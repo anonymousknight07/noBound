@@ -175,7 +175,7 @@ const Footer = () => {
 
             <div className="flex items-center space-x-4 sm:space-x-6">
               <a
-                href="https://github.com/anonymousknight07"
+                href="https://akshath.vercel.app/blog/the-story-behind-nobound"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center space-x-2 text-gray-400 hover:text-white transition-all duration-300 bg-gray-700/50 hover:bg-gray-600/50 px-4 py-2 rounded-full border border-gray-600/30 hover:border-gray-500/50 hover:scale-105"
@@ -188,10 +188,17 @@ const Footer = () => {
               </a>
 
               <button className="group flex items-center space-x-2 text-gray-400 hover:text-yellow-400 transition-all duration-300 bg-gray-700/50 hover:bg-yellow-500/10 px-4 py-2 rounded-full border border-gray-600/30 hover:border-yellow-400/30 hover:scale-105">
-                <Star className="w-5 h-5 group-hover:scale-110 group-hover:fill-current transition-all" />
-                <span className="font-medium text-sm sm:text-base">
-                  Star us
-                </span>
+                <a
+                  href="https://github.com/anonymousknight07/noBound"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center space-x-2 text-gray-400 hover:text-white transition-all duration-300 bg-gray-700/50 hover:bg-gray-600/50 px-4 py-2 rounded-full border border-gray-600/30 hover:border-gray-500/50 hover:scale-105"
+                >
+                  <Star className="w-5 h-5 group-hover:scale-110 group-hover:fill-current transition-all" />
+                  <span className="font-medium text-sm sm:text-base">
+                    Star us
+                  </span>
+                </a>
               </button>
             </div>
           </div>

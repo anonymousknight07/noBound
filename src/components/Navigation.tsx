@@ -54,7 +54,7 @@ const Navigation = () => {
         {/* CTA Button */}
         <div className="hidden sm:block md:hidden lg:block">
           <a
-            href="https://github.com/anonymousknight07"
+            href="https://akshath.vercel.app/blog/the-story-behind-nobound"
             target="_blank"
             rel="noopener noreferrer"
           >
