@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  /* Primary Brand Palette (#011535 based) */
+  --blue-50: #f0f7ff;
+  --blue-100: #e0efff;
+  --blue-200: #bae0ff;
+  --blue-300: #7cc8ff;
+  --blue-400: #36a9ff;
+  --blue-500: #0c8ce9;
+  --blue-600: #0066cc;
+  --blue-700: #014d99;
+  --blue-800: #013366;
+  --blue-900: #011535;
+
+  /* Complementary Accent Palette */
+  --green-50: #f0fdf9;
+  --green-100: #ccfbf1;
+  --green-200: #99f6e4;
+  --green-300: #5eead4;
+  --green-400: #2dd4bf;
+  --green-500: #14b8a6;
+  --green-600: #0d9488;
+  --green-700: #0f766e;
+  --green-800: #115e59;
+  --green-900: #134e4a;
+
+  /* Electric Accent */
+  --electric-green: #14b8a6;
+  --electric-blue: #0c8ce9;
+  
+  /* Neutrals */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+::selection {
+  background-color: var(--electric-green);
+  color: var(--blue-900);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--blue-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, var(--blue-500), var(--green-500));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, var(--blue-600), var(--green-600));
+}
+
+/* Glow Effects */
+.glow-overlay1 {
+  box-shadow: inset 0 -25px 50px rgba(93, 118, 255, 0.6), 0 0 30px rgba(93, 118, 255, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay2 {
+  box-shadow: inset 0 -20px 60px rgba(34, 197, 94, 0.6), 0 0 30px rgba(34, 197, 94, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay3 {
+  box-shadow: inset 0 -20px 60px rgba(107, 114, 128, 0.6), 0 0 30px rgba(107, 114, 128, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay4 {
+  box-shadow: inset 0 -20px 60px rgba(67, 56, 202, 0.6), 0 0 30px rgba(67, 56, 202, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay5 {
+  box-shadow: inset 0 -20px 60px rgba(245, 158, 11, 0.6), 0 0 30px rgba(245, 158, 11, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay6 {
+  box-shadow: inset 0 -20px 60px rgba(93, 118, 255, 0.6), 0 0 30px rgba(93, 118, 255, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.glow-overlay7 {
+  box-shadow: inset 0 -20px 60px rgba(240, 82, 55, 0.6), 0 0 30px rgba(240, 82, 55, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px var(--electric-green);
+  }
+  50% {
+    box-shadow: 0 0 40px var(--electric-green), 0 0 60px var(--electric-green);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes text-focus-in {
+  0% {
+    filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    filter: blur(0px);
+    opacity: 1;
+  }
+}
+
+@keyframes scroll-watcher {
+  from {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateY(0px);
+  }
+}
+
+@keyframes bounce-in {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes wiggle {
+  0%, 7% {
+    transform: rotateZ(0);
+  }
+  15% {
+    transform: rotateZ(-15deg);
+  }
+  20% {
+    transform: rotateZ(10deg);
+  }
+  25% {
+    transform: rotateZ(-10deg);
+  }
+  30% {
+    transform: rotateZ(6deg);
+  }
+  35% {
+    transform: rotateZ(-4deg);
+  }
+  40%, 100% {
+    transform: rotateZ(0);
+  }
+}
+
+/* Animation Classes */
+.float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.glow {
+  animation: glow 3s ease-in-out infinite;
+}
+
+.rotate {
+  animation: rotate 20s linear infinite;
+}
+
+.text-focus-in {
+  animation: text-focus-in 1s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+}
+
+.scroll-watcher {
+  animation: scroll-watcher 0.8s ease-out forwards;
+}
+
+.bounce-in {
+  animation: bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55) both;
+}
+
+.wiggle {
+  animation: wiggle 2s ease-in-out infinite;
+}
+
+/* Gradient Text Effects */
+.gradient-text-primary {
+  background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-accent {
+  background: linear-gradient(135deg, var(--green-500), var(--electric-green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-fun {
+  background: linear-gradient(45deg, var(--blue-500), var(--green-500), var(--blue-600));
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shift 3s ease infinite;
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Interactive Elements */
+.interactive-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.interactive-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(93, 118, 255, 0.2);
+}
+
+.fun-button {
+  background: linear-gradient(135deg, var(--blue-600), var(--blue-700));
+  border: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.fun-button:hover {
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-600));
+  transform: translateY(-2px);
+}
+
+.fun-button:active {
+  transform: translateY(0px);
+}
+
+/* Decorative Elements */
+.decorative-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  opacity: 0.7;
+  animation: float 6s ease-in-out infinite;
+}
+
+.decorative-blob:nth-child(1) {
+  background: linear-gradient(45deg, var(--blue-400), var(--blue-600));
+  animation-delay: 0s;
+}
+
+.decorative-blob:nth-child(2) {
+  background: linear-gradient(45deg, var(--green-400), var(--green-600));
+  animation-delay: 2s;
+}
+
+.decorative-blob:nth-child(3) {
+  background: linear-gradient(45deg, var(--blue-300), var(--green-300));
+  animation-delay: 4s;
+}
+
+/* Responsive video container */
+@media (max-width: 768px) {
+  video {
+    object-position: center;
+  }
+}
+
+/* Ensure text is readable on all screen sizes */
+@media (max-width: 640px) {
+  .gradient-text-primary,
+  .gradient-text-accent,
+  .gradient-text-fun {
+    line-height: 1.1;
+  }
+}
+
+/* Responsive spacing adjustments */
+@media (max-width: 480px) {
+  .decorative-blob {
+    filter: blur(20px);
+    opacity: 0.4;
+  }
+}
