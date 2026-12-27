@@ -13,10 +13,3 @@ pnpm install
 pnpm dev
 pnpm build
 ```
-
-## Publish a new version of the app
-
-1. Put the files from the app's `release/` folder in `public/`: `noBound-Setup-<version>.exe`, the `.deb` and the `.AppImage`. GitHub refuses files over 100 MiB (104.8 MB), and the AppImage is close to that.
-2. Change the version and sizes in `src/site.ts`.
-
-The Mac row on the page stays without a link until `FILES.mac` in `src/site.ts` has a file.
